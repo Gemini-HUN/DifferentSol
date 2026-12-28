@@ -3,7 +3,7 @@
 ## How to install mods?
 I recommend [Spore ModAPI Launcher Kit](https://launcherkit.sporecommunity.com/) for installing Spore mods. Please read the installation instructions first.
 # What this mod do?
-Replace the Sol system planets from Mercury to Mars and give new names to the whole planets.<br>
+Replace the Sol system planets from Mercury to Mars and give new names to the whole system.<br>
 ## The Solar system new names:
 * Sol as **Gemini's system**
 * Mecury as **Moon's hot pineapples**
