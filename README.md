@@ -41,3 +41,5 @@ Replace the Sol system planets from Mercury to Mars and give new names to the wh
 * **Fennec** added a planet idea
 * **Aster** added a planet idea
 * [@ShiraTheMogul](https://github.com/ShiraTheMogul) translated the names to chinese (zh-tw)
+
+**A galaxy reset is recommended before using this mod.**
