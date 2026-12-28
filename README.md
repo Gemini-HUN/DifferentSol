@@ -10,7 +10,7 @@ Replace the Sol system planets from Mercury to Mars and give new names to the wh
 * hu-hu
 * pl-pl by Breadguette
 * pt-br by Moon
-* zh-tw by Xi
+* zh-tw by [@ShiraTheMogul](https://github.com/ShiraTheMogul)
 ## The Solar system new names:
 * Sol as **Gemini's system**
 * Mecury as **Moon's hot pineapples**
