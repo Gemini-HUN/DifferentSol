@@ -5,17 +5,17 @@ I recommend [Spore ModAPI Launcher Kit](https://launcherkit.sporecommunity.com/)
 # What this mod do?
 Replace the Sol system planets from Mercury to Mars and give new names to the whole planets.<br>
 ## The Solar system new names:
-* Sol as *Gemini's system*
-* Mecury as *Moon's hot pineapples*
-* Venus as *Fester's melted gears*
-* Earth as *Breadguette's foggy wasteland*
-* Moon as *Fennec's icy touch*
-* Mars as *Aster's living cube*
-* Jupiter as *[GAS_GIANT_01]*
-* Ganymede as *[RNG_MOON_01]*
-* Saturn as *[GAS_GIANT_02]*
-* Titan as *[RNG_MOON_02]*
-* Uranus as *[GAS_GIANT_03]*
+* Sol as **Gemini's system**
+* Mecury as **Moon's hot pineapples**
+* Venus as **Fester's melted gears**
+* Earth as **Breadguette's foggy wasteland**
+* Moon as **Fennec's icy touch**
+* Mars as **Aster's living cube**
+* Jupiter as **[GAS_GIANT_01]**
+* Ganymede as **[RNG_MOON_01]**
+* Saturn as **[GAS_GIANT_02]**
+* Titan as **[RNG_MOON_02]**
+* Uranus as **[GAS_GIANT_03]**
 * Neptune as **[GAS_GIANT_04]**
 ## What planets you can find?
 * Moon's hot pineapples
