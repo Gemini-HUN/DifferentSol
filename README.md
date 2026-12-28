@@ -4,6 +4,9 @@
 I recommend [Spore ModAPI Launcher Kit](https://launcherkit.sporecommunity.com/) for installing Spore mods. Please read the installation instructions first.
 # What this mod do?
 Replace the Sol system planets from Mercury to Mars and give new names to the whole system.
+# Not compatible with
+* Mods that modify the Sol system
+* Mods that overwrite few UI texts in space stage **except if the mod only change the ui visual appearance**
 ## Available translations:
 * en-gb
 * en-us
