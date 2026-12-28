@@ -35,9 +35,9 @@ Replace the Sol system planets from Mercury to Mars and give new names to the wh
 * **Aster's living cube** will be Cubeplanet T1
 ### Credits
 * Gemini make the mod and translated the names to Hungarian
-* Moon translated the names to placeholder and added a planet idea
+* **Moon** translated the names to Brazilian Portuguese (pt-br) and added a planet idea
 * Fester added a planet idea
-* [@thebreadguette](https://github.com/thebreadguette) translated the names to Polish and added a planet idea
+* [@thebreadguette](https://github.com/thebreadguette) translated the names to Polish (pl-pl) and added a planet idea
 * **Fennec** added a planet idea
 * **Aster** added a planet idea
 * [@ShiraTheMogul](https://github.com/ShiraTheMogul) translated the names to chinese (zh-tw)
