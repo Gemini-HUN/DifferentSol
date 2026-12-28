@@ -3,13 +3,25 @@
 ## How to install mods?
 I recommend [Spore ModAPI Launcher Kit](https://launcherkit.sporecommunity.com/) for installing Spore mods. Please read the installation instructions first.
 # What this mod do?
-Replace the Sol system planets from Mercury to Mars.<br>
-* Mercury
-* Venus
-* Earth
-* Moon
-* Mars
-<br>
-* Other planets are the same but got different names.
-
+Replace the Sol system planets from Mercury to Mars and give new names to the whole planets.<br>
+## The Solar system new names:
+* Sol as *Gemini's system*
+* Mecury as *Moon's hot pineapples*
+* Venus as *Fester's melted gears*
+* Earth as *Breadguette's foggy wasteland*
+* Moon as *Fennec's icy touch*
+* Mars as *Aster's living cube*
+* Jupiter as *[GAS_GIANT_01]*
+* Ganymede as *[RNG_MOON_01]*
+* Saturn as *[GAS_GIANT_02]*
+* Titan as *[RNG_MOON_02]*
+* Uranus as *[GAS_GIANT_03]*
+* Neptune as *[GAS_GIANT_04]*
+## What planets you can find?
+`# Our Solar System
+* Moon's hot pineapples
+* Fester's melted gears
+* Breadguette's foggy wasteland
+* Fennec's icy touch
+* Aster's living cube
 ### Credits
