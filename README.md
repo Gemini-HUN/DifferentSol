@@ -16,9 +16,8 @@ Replace the Sol system planets from Mercury to Mars and give new names to the wh
 * Saturn as *[GAS_GIANT_02]*
 * Titan as *[RNG_MOON_02]*
 * Uranus as *[GAS_GIANT_03]*
-* Neptune as *[GAS_GIANT_04]*
+* Neptune as **[GAS_GIANT_04]**
 ## What planets you can find?
-`# Our Solar System
 * Moon's hot pineapples
 * Fester's melted gears
 * Breadguette's foggy wasteland
