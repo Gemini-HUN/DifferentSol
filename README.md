@@ -8,8 +8,8 @@ Replace the Sol system planets from Mercury to Mars and give new names to the wh
 * en-gb
 * en-us
 * hu-hu
-* pl-pl by Breadguette
-* pt-br by Moon
+* pl-pl by [@thebreadguette](https://github.com/thebreadguette)
+* pt-br by **Moon**
 * zh-tw by [@ShiraTheMogul](https://github.com/ShiraTheMogul)
 ## The Solar system new names:
 * Sol as **Gemini's system**
