@@ -37,7 +37,7 @@ Replace the Sol system planets from Mercury to Mars and give new names to the wh
 * [@Gemini-HUN](https://github.com/Gemini-HUN) made the mod and translated the names to Hungarian (hu-hu)
 * **Moon** translated the names to Brazilian Portuguese (pt-br) and added a planet idea
 * [@Chronomaza](https://github.com/Chronomaza) added a planet idea
-* [@thebreadguette](https://github.com/thebreadguette) translated the names to Polish (pl-pl) and added a planet idea
+* [@Fefluffle](https://github.com/Fefluffle) translated the names to Polish (pl-pl) and added a planet idea
 * **Fennec** added a planet idea
 * **Aster** added a planet idea
 * [@ShiraTheMogul](https://github.com/ShiraTheMogul) translated the names to chinese (zh-tw)
