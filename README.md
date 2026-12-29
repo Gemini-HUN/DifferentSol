@@ -18,7 +18,7 @@ Replace the Sol system planets from Mercury to Mars and give new names to the wh
 * Sol as **Gemini's system**
 * Mecury as **Moon's hot pineapples**
 * Venus as **Fester's melted gears**
-* Earth as **Breadguette's foggy wasteland**
+* Earth as **Fefluffle's foggy wasteland**
 * Moon as **Fennec's icy touch**
 * Mars as **Aster's living cube**
 * Jupiter as **[GAS_GIANT_01]**
@@ -30,7 +30,7 @@ Replace the Sol system planets from Mercury to Mars and give new names to the wh
 ## What planets you can find?
 * **Moon's hot pineapples** will be Storybook pineapple lava T0
 * **Fester's melted gears** will be Storybook gear lava T0
-* **Breadguette's foggy wasteland** will be Spiralplanet icy and max atmosphere T0
+* **Fefluffle's foggy wasteland** will be Spiralplanet icy and max atmosphere T0
 * **Fennec's icy touch** will be Storybook tentacle icy T0
 * **Aster's living cube** will be Cubeplanet T1
 ### Credits
